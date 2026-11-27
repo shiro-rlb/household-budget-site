@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everyday Budget — Household Budget Planner & Tracker</title>
+<meta name="description" content="A working household budget site: a monthly dashboard, a budget planner with guideline checks, an expense tracker, savings-goal calculators and reference figures.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">$</span>
+    <span class="brand-text">Everyday Budget<small>Household Budget Tools</small></span>
+  </a>
+  <nav class="site-nav" aria-label="Sections">
+    <a href="#/" data-nav="home">Dashboard</a>
+    <a href="#/planner" data-nav="planner">Planner</a>
+    <a href="#/expenses" data-nav="expenses">Expenses</a>
+    <a href="#/goals" data-nav="goals">Savings Goals</a>
+    <a href="#/guide" data-nav="guide">Guide &amp; Figures</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <p class="foot-title">About the numbers</p>
+    <p class="foot-note">The dashboard and tracker open on a sample month for a two-adult household so every
+    tool has real figures in it; edit the planner, add your own expenses, and set your own goal to make
+    them yours. Reference averages: U.S. Bureau of Labor Statistics, Consumer Expenditure Survey 2023.
+    Guideline shares (the 50/30/20 rule, the 30% housing ceiling) are rules of thumb, not advice.</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
